@@ -4,6 +4,9 @@ Welcome to the BigMood wiki!
 This Mood-Tracking app is a simple and flexible way for a user to monitor and evaluate moods over time. A mood diary can be a valuable component in gauging depression and anxiety levels during the day. Also, the app includes features such as tracking mood history, attaching geolocation to a mood event and mood following and sharing which are presented in a user-friendly interface.
 
 **Terminology**
+1. Automatic Reminders- Configure reminders to update your mood diary as and when needed.
+2. Mood-Tracking- Track your moods
+
 
 
 **Competitive apps**
