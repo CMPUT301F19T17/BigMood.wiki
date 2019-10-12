@@ -40,7 +40,9 @@ The user can be any person or organization interested in using a mood tracking a
 
 **References**
 [1] Adapted from Everyday Health.https://www.everydayhealth.com/columns/therese-borchard-sanity-break/the-6-best-mood-apps/ .Accessed Oct 11,2019.
+
 [2] Adapted from Happier Human . https://www.happierhuman.com/best-mood-tracker-apps/ . Accessed Oct 10,2019.
+
 [3] Adapted from Collins Dictionary. https://www.collinsdictionary.com/dictionary/english/geolocation . Accessed Oct 12,2019.
 
 
