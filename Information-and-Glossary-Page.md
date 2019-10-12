@@ -25,6 +25,7 @@ The user can be any person or organization interested in using a mood tracking a
 3. Mood History - List of moods ordered in reverse chronological order(recent moods first).
 4. Mood Sharing- Following the most recent mood event
 5. Mood Following- Sharing the most recent mood event.
+
 6  Geolocation- the use of technology to identify the geographical location of an internet user.
 
 **Competitive apps**
