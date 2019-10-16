@@ -25,8 +25,10 @@ The user can be any person or organization interested in using a mood tracking a
 3. Mood History - List of moods ordered in reverse chronological order(recent moods first).
 4. Mood Sharing- Following the most recent mood event
 5. Mood Following- Sharing the most recent mood event.
-
 6  Geolocation- the use of technology to identify the geographical location of an internet user.
+7. Profile Screen - This interface shows the basic information of the user.
+8. Navigation- The user can relocate from one screen of the application to another.
+9. Emotional States- State of a person's emotions (specifically in regards to pleasure or dejection).
 
 **Competitive apps**
 1. Daylio
@@ -49,6 +51,8 @@ The user can be any person or organization interested in using a mood tracking a
 
 [3] Adapted from Collins Dictionary. https://www.collinsdictionary.com/dictionary/english/geolocation . Accessed Oct 12,2019.
 
+[4] Adapted from Free Dictionary. https://www.thefreedictionary.com/emotional+state . Accessed Oct 16,2019.
+
 
 **License**
 Copyright (c) 2019 CMPUT301F19T17
@@ -58,4 +62,3 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
