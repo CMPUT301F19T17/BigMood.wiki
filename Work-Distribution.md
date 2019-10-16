@@ -1,0 +1,31 @@
+# Part 2
+
+### Cameron
+* Contributed to Product Backlog
+* Contributed to Wiki and Work Distribution
+* Contributed to User Story Rationales
+* Contributed to Review
+
+### Nick
+* Contributed to Product Backlog
+* Contributed to Mock up
+* Contributed to Storyboard Sequence
+* Contributed to Review
+
+### Ranajay
+* Contributed to Glossary
+* Contributed to Information Sources
+* Contributed to Review
+
+### Ryan
+* Contributed to UML Object Oriented Analysis
+* Contributed to Review
+
+### Sophie
+* Contributed to Mock up
+* Contributed to Storyboard Sequence
+* Contributed to Review
+
+### Tri
+* Contributed to UML Object Oriented Analysis
+* Contributed to Review
