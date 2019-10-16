@@ -9,7 +9,7 @@ This Mood-Tracking app is a simple and flexible way for a user to monitor and ev
 The user can be any person or organization interested in using a mood tracking application for a variety of reasons. 
 
 **Process**
-1. Profile-The user is asked to create a profile with a unique username. After successful account creation, the user can proceed to use the various different features of this mood-tracking application. This allows the user to feel a certain degree of security as other users can not access the mood history.
+1. Profile-The user is asked to create a profile with a unique username. After successful account creation, the user can proceed to use the various different features of this mood-tracking application. This allows the user to feel a certain degree of security as other users cannot access the mood history.
 
 2. Mood-tracking - The user can add mood events to the mood history (which is initially empty) and describe the reasons for feeling that particular mood along with an emoticon. Also, the user can specify the social situation which causes a particular mood to arise. 
 
