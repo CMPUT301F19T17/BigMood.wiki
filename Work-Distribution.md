@@ -19,13 +19,16 @@
 
 ### Ryan
 * Contributed to UML Object Oriented Analysis
+* Contributed to Work Distribution
 * Contributed to Review
 
 ### Sophie
 * Contributed to Mock up
 * Contributed to Storyboard Sequence
+* Contributed to Work Distribution
 * Contributed to Review
 
 ### Tri
 * Contributed to UML Object Oriented Analysis
+* Contributed to Work Distribution
 * Contributed to Review
