@@ -29,6 +29,7 @@ The user can be any person or organization interested in using a mood tracking a
 7. Profile Screen - This interface shows the basic information of the user.
 8. Navigation- The user can relocate from one screen of the application to another.
 9. Emotional States- State of a person's emotions (specifically in regards to pleasure or dejection).
+10. Mood Dialog- A dialog box which displays user or followers mood events (information about social situation , reason etc).
 
 **Competitive apps**
 1. Daylio
