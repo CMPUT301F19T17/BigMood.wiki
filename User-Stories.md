@@ -3,7 +3,6 @@
 ## US 01.01.01
 ### Story Points: 3
 ### Risk Level: Low
-
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation.
 
 **Rationale:** So that I can keep track of my moods, and why I feel that way
