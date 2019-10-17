@@ -45,7 +45,7 @@ As a participant, I want to express the reason why for a mood event using a brie
 
 **Rationale:** So that I can expand upon "why" I felt that way.
 
-##US 02.02.01
+## US 02.02.01
 ### Story Points: 4
 ### Risk Level: Medium
 As a participant, I want to express the reason why for a mood event using a photograph.
