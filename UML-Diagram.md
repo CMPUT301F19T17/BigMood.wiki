@@ -1,1 +1,1 @@
-![UML Diagram](https://github.com/CMPUT301F19T17/BigMood/blob/master/doc/ui/ui-layout.png)
+![UML Diagram](https://github.com/CMPUT301F19T17/BigMood/blob/master/doc/ui/uml.png)
