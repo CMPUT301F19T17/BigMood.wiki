@@ -4,12 +4,14 @@
 * Contributed to Product Backlog
 * Contributed to Wiki and Work Distribution
 * Contributed to User Story Rationales
+* Contributed to UML Diagram
 * Contributed to Review
 
 ### Nick
 * Contributed to Product Backlog
 * Contributed to Mock up
 * Contributed to Storyboard Sequence
+* Contributed to UML Diagram
 * Contributed to Review
 
 ### Ranajay
