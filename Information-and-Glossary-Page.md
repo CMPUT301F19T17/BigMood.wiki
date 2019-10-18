@@ -17,19 +17,19 @@ The user can be any person or organization interested in using a mood tracking a
 
 4. Viewing Mood History-The user can view the mood history (reverse chronological order) and also set filters to view specific mood events.
 
-5. Mood following and sharing -Another user can follow or share the most recent mood event in your mood history as ways of describing their own mood events.
+5. Mood following and sharing - Another user can follow or share the most recent mood event in your mood history as ways of describing their own mood events.
 
 **Terminology**
 1. Mood Reminders - Configure reminders to update your mood diary as and when needed.
 2. Mood-Tracking - Track your moods.
 3. Mood History - List of moods ordered in reverse chronological order(recent moods first).
-4. Mood Sharing- Following the most recent mood event
-5. Mood Following- Sharing the most recent mood event.
-6  Geolocation- the use of technology to identify the geographical location of an internet user.
+4. Mood Sharing - Following the most recent mood event
+5. Mood Following - Sharing the most recent mood event.
+6  Geolocation - the use of technology to identify the geographical location of an internet user.
 7. Profile Screen - This interface shows the basic information of the user.
-8. Navigation- The user can relocate from one screen of the application to another.
-9. Emotional States- State of a person's emotions (specifically in regards to pleasure or dejection).
-10. Mood Dialog- A dialog box which displays user or followers mood events (information about social situation , reason etc).
+8. Navigation - The user can relocate from one screen of the application to another.
+9. Emotional States - State of a person's emotions (specifically in regards to pleasure or dejection).
+10. Mood Dialog - A dialog box which displays user or followers mood events (information about social situation , reason etc).
 
 **Competitive apps**
 1. Daylio
