@@ -5,7 +5,6 @@
 ### [Skeleton UI](https://github.com/CMPUT301F19T17/BigMood/projects/1#card-28076085)
 
 ## Cameron
-### [Create Mood Class](https://github.com/CMPUT301F19T17/BigMood/projects/1#card-28208112)
 ### [User Story 01.01.01](https://github.com/CMPUT301F19T17/BigMood/projects/1#card-27468622)
 
 ## Sophie
