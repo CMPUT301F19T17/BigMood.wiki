@@ -1,4 +1,4 @@
-# Part 2
+# Project Part 2
 
 ### Cameron
 * Contributed to Product Backlog
@@ -34,3 +34,48 @@
 * Contributed to UML Object Oriented Analysis
 * Contributed to Work Distribution
 * Contributed to Review
+
+
+
+# Project Part 3
+
+### Cameron
+* 
+
+### Nick
+* Contributed to Project Timeline
+* Contributed to Work distribution
+
+### Ranajay
+* 
+
+### Ryan
+* 
+
+### Sophie
+* 
+
+### Tri
+* 
+
+
+
+# Project Part 4
+
+### Cameron
+* 
+
+### Nick
+* 
+
+### Ranajay
+* 
+
+### Ryan
+* 
+
+### Sophie
+* 
+
+### Tri
+* 
