@@ -18,7 +18,7 @@
 
 | User Story  | Summary              | Story Points | Completed By |
 | :---------- | :------------------- | :----------- | :----------- |
-| US 03.01.01 | Unique username      | 2            | N/A          |
+| US 03.01.01 | Unique username      | 2            | Nectarios    |
 | US 05.01.01 | Ask to follow        | 5            | N/A          |
 | US 05.02.01 | Grant follow request | 3            | N/A          |
 | US 05.03.01 | Following mood list  | 3            | N/A          |
