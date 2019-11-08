@@ -69,7 +69,11 @@
 
 
 ### Tri
-* 
+* Contributed to UI/User Story testing
+* Contributed to UML
+* Contributed to US 04.02.01
+* Contributed to US 02.01.01
+* Contributed to US 02.03.01
 
 
 
