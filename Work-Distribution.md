@@ -40,7 +40,10 @@
 # Project Part 3
 
 ### Cameron
-* 
+* Contributed to tests for many user stories, full list found [here](https://github.com/CMPUT301F19T17/BigMood/wiki/Sprint-Planning)
+* Contributed to 
+* Contributed to UI
+* Contributed to Wiki
 
 ### Nick
 * Contributed to Project Timeline
