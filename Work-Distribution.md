@@ -45,6 +45,9 @@
 ### Nick
 * Contributed to Project Timeline
 * Contributed to Work distribution
+* Contributed to UML
+* Contributed to Firestore backend
+* Contributed to UI
 
 ### Ranajay
 * 
