@@ -41,7 +41,7 @@
 
 ### Cameron
 * Contributed to tests for many user stories, full list found [here](https://github.com/CMPUT301F19T17/BigMood/wiki/Sprint-Planning#cameron-1)
-* Contributed to 
+* Contributed to model classes
 * Contributed to UI
 * Contributed to Wiki
 
