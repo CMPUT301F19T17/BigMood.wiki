@@ -48,6 +48,7 @@
 * Contributed to UML
 * Contributed to Firestore backend
 * Contributed to UI
+* Contributed to Wiki
 
 ### Ranajay
 * 
