@@ -1,4 +1,4 @@
-#Sprint 1 (October 23 - October 30 2019)
+# Sprint 1 (October 23 - October 30 2019)
 
 ## Nectarios
 ### Firestore Initialization
@@ -19,7 +19,7 @@
 ### User Story 02.01.01
 ### User Story 02.03.01
 
-#Sprint 2 (October 31 - November 6 2019)
+# Sprint 2 (October 31 - November 6 2019)
 
 ## Nectarios
 ### Finishing Firestore Initialization
