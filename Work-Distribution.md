@@ -54,7 +54,7 @@
 * Contributed to Wiki
 
 ### Ranajay
-* 
+* Contributed to US 02.02.01
 
 ### Ryan
 * Contributed to Intent/UI Testing
@@ -63,7 +63,10 @@
 * Contributed to US 01.03.01
 
 ### Sophie
-* 
+* Contributed to Intent/UI Testing
+* Contributed to US 01.04.01
+* Contributed to US 01.05.01
+
 
 ### Tri
 * 
