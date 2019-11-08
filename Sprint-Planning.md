@@ -19,6 +19,10 @@
 ### User Story 02.01.01
 ### User Story 02.03.01
 
+## Ranajay
+### User Story 02.02.01
+### User Story 06.01.01
+
 # Sprint 2 (October 31 - November 6 2019)
 
 ## Nectarios
@@ -36,9 +40,12 @@
 ### Finishing User Story 01.02.01
 ### Finishing User Story 01.03.01
 
-
 ## Tri
 ### Finishing User Story 02.01.01
 ### Finishing User Story 02.03.01
 ### User Story 04.01.01
 ### User Story 04.02.01
+
+## Ranajay
+### Finishing User Story 02.02.01
+### User Story 06.01.01
