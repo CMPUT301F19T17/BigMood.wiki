@@ -55,6 +55,7 @@
 
 ### Ranajay
 * Contributed to US 02.02.01
+* Contributed to UI Testing (SignUpActivity Test)
 
 ### Ryan
 * Contributed to Intent/UI Testing
