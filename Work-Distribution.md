@@ -81,7 +81,10 @@
 # Project Part 4
 
 ### Cameron
-* 
+* Contributed to US 05.03.01
+* Contributed to US 06.03.01
+* Contributed to UML
+* Contributed to Intent Testing
 
 ### Nick
 * 
