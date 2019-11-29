@@ -71,7 +71,8 @@
 ### 
 
 ## Ranajay
-### 
+### US 02.02.01
+### US 06.01.01
 
 # Sprint 4 (November 13 - November 20)
 ## Nectarios
@@ -99,7 +100,7 @@
 ### 
 
 ## Ranajay
-### 
+### Finishing US 06.01.01
 
 # Final Sprint (November 20 - November 27)
 ## Nectarios
@@ -126,4 +127,6 @@
 ### Update UML
 
 ## Ranajay
-### 
+### Testing US 02.02.01
+### Finishing US 02.02.01
+### Revising other tests
