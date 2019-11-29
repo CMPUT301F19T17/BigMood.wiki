@@ -90,7 +90,9 @@
 * 
 
 ### Ryan
-* 
+* Contributed to US 05.01.01
+* Contributed to UML
+* Contributed to Intent Testing
 
 ### Sophie
 * 
