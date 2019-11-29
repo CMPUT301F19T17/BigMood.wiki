@@ -52,7 +52,9 @@
 
 # Sprint 3 (November 7 - November 13)
 ## Nectarios
-###
+### Creation of MockRepository
+### Firestore integration & security rules
+### Backend support for US 05.03.01
 
 ## Cameron
 ### US 05.03.01
@@ -76,7 +78,10 @@
 
 # Sprint 4 (November 13 - November 20)
 ## Nectarios
-###
+### Finishing Mock Repository
+### Backend support for US 05.03.01
+### Backend support / implementation of US 05.02.01
+### Backend support of US 05.01.01
 
 ## Cameron
 ### Finishing US 05.03.01
@@ -104,7 +109,10 @@
 
 # Final Sprint (November 20 - November 27)
 ## Nectarios
-
+### Backend support / implementation of US 02.02.01
+### Backend support / implementation of US 06.01.01
+### Backend support / implementation of US 06.03.01
+### Firebase storage implementation
 
 ## Cameron
 ### App polish and overall testing
