@@ -49,3 +49,69 @@
 ## Ranajay
 ### Finishing User Story 02.02.01
 ### User Story 06.01.01
+
+# Sprint 3 (November 7 - November 13)
+## Nectarios
+###
+
+## Cameron
+### US 05.03.01
+### US 06.03.01
+
+## Sophie
+### 
+
+## Ryan
+### 
+
+
+## Tri
+### 
+
+## Ranajay
+### 
+
+Sprint 4 (November 13 - November 20)
+## Nectarios
+###
+
+## Cameron
+### Finishing US 05.03.01
+### Finishing US 06.03.01
+### Testing for US 05.03.01
+### Testing for US 06.03.01
+
+## Sophie
+### 
+
+## Ryan
+### 
+
+
+## Tri
+### 
+
+## Ranajay
+### 
+
+# Final Sprint (November 20 - November 27)
+## Nectarios
+
+
+## Cameron
+### App polish and overall testing
+### Wiki updating
+### UML Updating
+
+## Sophie
+### 
+
+## Ryan
+### 
+
+
+## Tri
+### 
+
+## Ranajay
+### 
