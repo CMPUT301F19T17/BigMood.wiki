@@ -67,6 +67,7 @@
 
 
 ## Tri
+### US 06.02.01
 ### 
 
 ## Ranajay
@@ -92,6 +93,9 @@
 
 
 ## Tri
+### Finishing US 06.02.01
+### Testing US 06.02.01
+### Revising other tests
 ### 
 
 ## Ranajay
@@ -116,7 +120,9 @@
 
 
 ## Tri
-### 
+### Testing US 06.02.01
+### Revising other tests
+### Update UML
 
 ## Ranajay
 ### 
