@@ -55,7 +55,7 @@
 
 ### Ranajay
 * Contributed to US 02.02.01
-* Contributed to Unit Testing (SignUpActivity Test)
+* Contributed to Unit Testing 
 
 ### Ryan
 * Contributed to Intent/UI Testing
@@ -90,7 +90,9 @@
 * 
 
 ### Ranajay
-* 
+* Contributed to US 06.01.01
+* Contributed to US 02.02.01
+* Contributed to Intent Testing
 
 ### Ryan
 * Contributed to US 05.01.01
