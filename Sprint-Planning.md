@@ -84,7 +84,7 @@
 ### Testing for US 06.03.01
 
 ## Sophie
-### Testing for US 05.02.01
+### Testing US 05.02.01
 
 ## Ryan
 ### Finishing US 05.01.01
@@ -111,8 +111,8 @@
 ### UML Updating
 
 ## Sophie
-### Finishing US 05.02.01
-### Finishing US 03.01.01
+### Testing US 05.02.01
+### Testing US 03.01.01
 
 ## Ryan
 ### Testing US 05.01.01
