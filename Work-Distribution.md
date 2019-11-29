@@ -87,7 +87,12 @@
 * Contributed to Intent Testing
 
 ### Nick
-* 
+* Contributed to UML
+* Contributed to UI Storyboard/Layout
+* Contributed to Firestore
+* Contributed to Firebase Storage
+* Contributed to Image & Geolocation implementation
+* Contributed to UI Creation/Cleanup
 
 ### Ranajay
 * Contributed to US 06.01.01
