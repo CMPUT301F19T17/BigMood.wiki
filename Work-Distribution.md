@@ -98,7 +98,8 @@
 * Contributed to Intent Testing
 
 ### Sophie
-* 
+* Contributed to US 05.03.01
+* Contributed to Intent Testing
 
 ### Tri
 * 
