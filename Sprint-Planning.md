@@ -113,6 +113,7 @@
 ### Backend support / implementation of US 06.01.01
 ### Backend support / implementation of US 06.03.01
 ### Firebase storage implementation
+### UML & Storyboard updates
 
 ## Cameron
 ### App polish and overall testing
