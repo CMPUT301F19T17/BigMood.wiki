@@ -18,11 +18,11 @@
 
 | User Story  | Summary              | Story Points | Completed |
 | :---------- | :------------------- | :----------- | :-------- |
-| US 02.02.01 | Photograph           | 4            | N         |
+| US 02.02.01 | Photograph           | 4            | Y         |
 | US 05.01.01 | Ask to follow        | 5            | Y         |
 | US 05.02.01 | Grant follow request | 3            | Y         |
-| US 05.03.01 | Following mood list  | 3            | N         |
-| US 06.01.01 | Attach location      | 5            | N         |
-| US 06.02.01 | Map of user moods    | 4            | N         |
-| US 06.03.01 | Map of following     | 4            | N         |
+| US 05.03.01 | Following mood list  | 3            | Y         |
+| US 06.01.01 | Attach location      | 5            | Y         |
+| US 06.02.01 | Map of user moods    | 4            | Y         |
+| US 06.03.01 | Map of following     | 4            | Y         |
 | **Total**   |                      | **28**       |           |
