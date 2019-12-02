@@ -109,4 +109,6 @@
 * Contributed to Intent Testing
 
 ### Tri
-* 
+* Contributed to US 06.02.01
+* Contributed to UML
+* Contributed to Intent Testing 
